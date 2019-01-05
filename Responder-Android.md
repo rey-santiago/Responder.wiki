@@ -1,2 +1,2 @@
-Welcome to the Responder wiki!
+See Android Responder mockups here
 https://projects.invisionapp.com/boards/M73RYRJJC42/
